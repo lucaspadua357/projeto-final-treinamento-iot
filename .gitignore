@@ -1,0 +1,19 @@
+# Credenciais
+firmware/include/secrets.h
+servidor/.env
+grafana/.env
+broker/passwd
+
+# Dados dos containers
+broker/data/
+broker/log/
+grafana/data/
+
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+
+# Python
+servidor/.venv/
+__pycache__/
+*.pyc
